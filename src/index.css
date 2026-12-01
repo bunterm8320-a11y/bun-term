@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --theme-primary: #0891B2;
+  --theme-hover: #0E7490;
+  --theme-light: #ECFEFF;
+  --theme-accent: #22D3EE;
+  --theme-border: #A5F3FC;
+  --theme-shadow: rgba(8, 145, 178, 0.28);
+}
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', 'Kantumruy Pro', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Kantumruy Pro', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Space Grotesk', monospace;
+  --color-primary: var(--theme-primary);
+  --color-primary-hover: var(--theme-hover);
+  --color-primary-light: var(--theme-light);
+  --color-primary-accent: var(--theme-accent);
+  --color-primary-border: var(--theme-border);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Kantumruy Pro', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+/* Direct (on-page) editing for the site owner */
+.inline-edit-active .inline-edit-target {
+  outline: 2px dashed var(--theme-primary);
+  outline-offset: 3px;
+  border-radius: 4px;
+  cursor: text;
+  background-color: color-mix(in srgb, var(--theme-primary) 8%, transparent);
+}

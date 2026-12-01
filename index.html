@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="km" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Talmeez — Graphic Design &amp; Brand Identity Studio</title>
+    <meta name="description" content="Interactive animated portfolio website showcasing brand identity, packaging, and graphic design with high-resolution gallery and client inquiry dashboard." />
+    <meta property="og:title" content="Talmeez — Graphic Design &amp; Brand Identity Studio" />
+    <meta property="og:description" content="Interactive animated portfolio website showcasing brand identity, packaging, and graphic design with high-resolution gallery and client inquiry dashboard." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var themes = {
+            orange: { primary: '#EA580C', hover: '#C2410C', light: '#FFF7ED', accent: '#FB923C', border: '#FED7AA', shadow: 'rgba(234, 88, 12, 0.28)' },
+            blue: { primary: '#2563EB', hover: '#1D4ED8', light: '#EFF6FF', accent: '#60A5FA', border: '#BFDBFE', shadow: 'rgba(37, 99, 235, 0.28)' },
+            emerald: { primary: '#059669', hover: '#047857', light: '#ECFDF5', accent: '#34D399', border: '#A7F3D0', shadow: 'rgba(5, 150, 105, 0.28)' },
+            violet: { primary: '#7C3AED', hover: '#6D28D9', light: '#F5F3FF', accent: '#A78BFA', border: '#DDD6FE', shadow: 'rgba(124, 58, 237, 0.28)' },
+            rose: { primary: '#E11D48', hover: '#BE123C', light: '#FFF1F2', accent: '#FB7185', border: '#FECDD3', shadow: 'rgba(225, 29, 72, 0.28)' },
+            amber: { primary: '#D97706', hover: '#B45309', light: '#FFFBEB', accent: '#FBBF24', border: '#FDE68A', shadow: 'rgba(217, 119, 6, 0.28)' },
+            cyan: { primary: '#0891B2', hover: '#0E7490', light: '#ECFEFF', accent: '#22D3EE', border: '#A5F3FC', shadow: 'rgba(8, 145, 178, 0.28)' },
+            slate: { primary: '#18181B', hover: '#09090B', light: '#F4F4F5', accent: '#71717A', border: '#E4E4E7', shadow: 'rgba(24, 24, 27, 0.28)' }
+          };
+          var savedLang = localStorage.getItem('talmeez_language');
+          var lang = savedLang === 'en' || savedLang === 'km' ? savedLang : 'km';
+          document.documentElement.lang = lang;
+
+          var savedTheme = localStorage.getItem('talmeez_theme');
+          var t = themes[savedTheme] || themes.cyan;
+          var root = document.documentElement.style;
+          root.setProperty('--theme-primary', t.primary);
+          root.setProperty('--theme-hover', t.hover);
+          root.setProperty('--theme-light', t.light);
+          root.setProperty('--theme-accent', t.accent);
+          root.setProperty('--theme-border', t.border);
+          root.setProperty('--theme-shadow', t.shadow);
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,300..700;1,300..700&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#FBFBFA] text-[#1E1E1E] antialiased selection:bg-(--theme-primary,#0891B2) selection:text-white min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
